@@ -1,0 +1,28 @@
+binders/kafka-binder/spring-cloud-stream-binder-kafka-core/src/main/java/org/springframework/cloud/stream/binder/kafka/properties/KafkaBinderConfigurationProperties.java
+  h_672296724013f2 748-754,758,766,770-777
+binders/kafka-binder/spring-cloud-stream-binder-kafka-core/src/test/java/org/springframework/cloud/stream/binder/kafka/properties/KafkaBinderConfigurationPropertiesTest.java
+  h_672296724013f2 51-62
+binders/kafka-binder/spring-cloud-stream-binder-kafka/src/main/java/org/springframework/cloud/stream/binder/kafka/KafkaBinderMetrics.java
+  h_672296724013f2 132-137
+binders/kafka-binder/spring-cloud-stream-binder-kafka/src/test/java/org/springframework/cloud/stream/binder/kafka/KafkaBinderMetricsTest.java
+  h_672296724013f2 53-54,63,105-106,383-420
+binders/kafka-binder/spring-cloud-stream-binder-kafka/src/test/java/org/springframework/cloud/stream/binder/kafka/integration/KafkaBinderMetricsDisabledIntegrationTests.java
+  h_672296724013f2 1-143
+docs/modules/ROOT/pages/kafka/kafka-binder/config-options.adoc
+  h_672296724013f2 118-126,130,138
+docs/modules/ROOT/pages/kafka/kafka-binder/metrics.adoc
+  h_672296724013f2 15-17
+docs/modules/ROOT/pages/kafka/kafka_overview.adoc
+  h_672296724013f2 158-166,170,178,774-776
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "25258f7e70ad826ac4c60622bcaca4e97d3a0864",
+  "prompts": {},
+  "humans": {
+    "h_672296724013f2": {
+      "author": "David Molina Estrada <davidmestr@ext.inditex.com>"
+    }
+  }
+}
